@@ -75,7 +75,7 @@
     {
       "name": "Блок 6",
       "games": [
-        {"id":"mm","title":"Spider-Man: Miles Morales","h":8,"dev":"L"},
+        {"id":"x-arkham-asylum","title":"Batman: Arkham Asylum","h":12,"dev":"L"},
         {"id":"g41","title":"Spider-Man 2","h":18,"dev":"S"},
         {"id":"g42","title":"Gears 5","h":12,"dev":"L"},
         {"id":"g43","title":"DOOM Eternal","h":15,"dev":"S"},
