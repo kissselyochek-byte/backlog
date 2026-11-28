@@ -90,9 +90,9 @@
     {
       "name": "Блок 7",
       "games": [
+        {"id":"x-arkham-city","title":"Batman: Arkham City","h":13,"dev":"L"},
         {"id":"g49","title":"Batman: Arkham Knight","h":17,"dev":"L"},
-        {"id":"g50","title":"Vampire: Swansong","h":15,"dev":"S"},
-        {"id":"g51","title":"Space Marine 2","h":12,"dev":"S"},
+                {"id":"g51","title":"Space Marine 2","h":12,"dev":"S"},
         {"id":"g52","title":"Prince of Persia: The Lost Crown","h":20,"dev":"L"},
         {"id":"g53","title":"Mafia: The Old Country","h":12,"dev":"S"},
         {"id":"x-me-andromeda","title":"Mass Effect: Andromeda","h":40,"dev":"S"},
@@ -113,6 +113,6 @@
   ],
   "later": ["Resident Evil 3","Resident Evil 4","Resident Evil 7","Resident Evil Village","Little Nightmares","Little Nightmares II","Silent Hill 2","Assassin's Creed: Freedom Cry (уже начат, во второй бэклог)","Halo: The Master Chief Collection (вся серия, 6 частей — во второй бэклог)"],
   "bench": {
-    "На замену, если что-то из очереди не зайдёт": ["Styx: Blades of Greed","Deus Ex: Mankind Divided","Dead Island 2","The Last of Us Part I","Cuphead","Nine Sols"]
+    "На замену, если что-то из очереди не зайдёт": ["Styx: Blades of Greed","Deus Ex: Mankind Divided","Dead Island 2","The Last of Us Part I","Cuphead","Nine Sols","Vampire: Swansong"]
   }
 }
